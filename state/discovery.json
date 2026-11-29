@@ -1064,6 +1064,14 @@
       "starred": true
     },
     {
+      "forked": false,
+      "repository": "DeadInternetStudios/100x-engineer-skill",
+      "source_entries": [
+        "DeadInternetStudios/100x-engineer-skill"
+      ],
+      "starred": true
+    },
+    {
       "forked": true,
       "repository": "debpalash/VoiceStudio",
       "source_entries": [
@@ -3759,6 +3767,14 @@
       "repository": "SYSTRAN/faster-whisper",
       "source_entries": [
         "SYSTRAN/faster-whisper"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "tangency-labs/solidcraft",
+      "source_entries": [
+        "tangency-labs/solidcraft"
       ],
       "starred": true
     },
