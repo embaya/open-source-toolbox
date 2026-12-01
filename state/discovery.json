@@ -667,6 +667,14 @@
       "starred": true
     },
     {
+      "forked": false,
+      "repository": "cathrynlavery/diagram-design",
+      "source_entries": [
+        "cathrynlavery/diagram-design"
+      ],
+      "starred": true
+    },
+    {
       "forked": true,
       "repository": "catnip-ai-tech/MaineCoon",
       "source_entries": [
@@ -1610,6 +1618,14 @@
       "starred": true
     },
     {
+      "forked": false,
+      "repository": "google-gemini/demolab",
+      "source_entries": [
+        "google-gemini/demolab"
+      ],
+      "starred": true
+    },
+    {
       "forked": true,
       "repository": "google-gemini/gemini-cli",
       "source_entries": [
@@ -1758,6 +1774,14 @@
     },
     {
       "forked": false,
+      "repository": "heartleo/zlib",
+      "source_entries": [
+        "heartleo/zlib"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "hejrafal/reactchat",
       "source_entries": [
         "hejrafal/reactchat"
@@ -1841,6 +1865,14 @@
       "repository": "Hikhakk/higgsfield-mcp-unified",
       "source_entries": [
         "Hikhakk/higgsfield-mcp-unified"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "hindsightai/hindsight",
+      "source_entries": [
+        "hindsightai/hindsight"
       ],
       "starred": true
     },
@@ -2220,6 +2252,14 @@
       "source_entries": [
         "embaya/certified-kubernetes-administrator-course",
         "kodekloudhub/certified-kubernetes-administrator-course"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "Koimsurai/Arke",
+      "source_entries": [
+        "Koimsurai/Arke"
       ],
       "starred": true
     },
@@ -2734,6 +2774,14 @@
       "repository": "nanobrowser/nanobrowser",
       "source_entries": [
         "nanobrowser/nanobrowser"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "NareshJagriya/tv-town-launcher",
+      "source_entries": [
+        "NareshJagriya/tv-town-launcher"
       ],
       "starred": true
     },
@@ -4090,14 +4138,6 @@
         "embaya/justhireme"
       ],
       "starred": false
-    },
-    {
-      "forked": false,
-      "repository": "vectorize-io/hindsight",
-      "source_entries": [
-        "vectorize-io/hindsight"
-      ],
-      "starred": true
     },
     {
       "forked": false,
