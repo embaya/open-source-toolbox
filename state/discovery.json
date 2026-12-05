@@ -1862,9 +1862,9 @@
     },
     {
       "forked": false,
-      "repository": "Hikhakk/higgsfield-mcp-unified",
+      "repository": "Hikhakk/genmedia-mcp",
       "source_entries": [
-        "Hikhakk/higgsfield-mcp-unified"
+        "Hikhakk/genmedia-mcp"
       ],
       "starred": true
     },
@@ -4389,6 +4389,14 @@
       "repository": "zonetecde/QuranCaption",
       "source_entries": [
         "zonetecde/QuranCaption"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "zou172866/Antigravity-agy-dart",
+      "source_entries": [
+        "zou172866/Antigravity-agy-dart"
       ],
       "starred": true
     },
