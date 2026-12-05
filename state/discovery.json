@@ -667,6 +667,14 @@
       "starred": true
     },
     {
+      "forked": false,
+      "repository": "cathrynlavery/diagram-design",
+      "source_entries": [
+        "cathrynlavery/diagram-design"
+      ],
+      "starred": true
+    },
+    {
       "forked": true,
       "repository": "catnip-ai-tech/MaineCoon",
       "source_entries": [
@@ -1060,6 +1068,14 @@
       "source_entries": [
         "davepoon/buildwithclaude",
         "embaya/buildwithclaude"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "DeadInternetStudios/100x-engineer-skill",
+      "source_entries": [
+        "DeadInternetStudios/100x-engineer-skill"
       ],
       "starred": true
     },
@@ -1602,6 +1618,14 @@
       "starred": true
     },
     {
+      "forked": false,
+      "repository": "google-gemini/demolab",
+      "source_entries": [
+        "google-gemini/demolab"
+      ],
+      "starred": true
+    },
+    {
       "forked": true,
       "repository": "google-gemini/gemini-cli",
       "source_entries": [
@@ -1750,6 +1774,14 @@
     },
     {
       "forked": false,
+      "repository": "heartleo/zlib",
+      "source_entries": [
+        "heartleo/zlib"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "hejrafal/reactchat",
       "source_entries": [
         "hejrafal/reactchat"
@@ -1830,9 +1862,17 @@
     },
     {
       "forked": false,
-      "repository": "Hikhakk/higgsfield-mcp-unified",
+      "repository": "Hikhakk/genmedia-mcp",
       "source_entries": [
-        "Hikhakk/higgsfield-mcp-unified"
+        "Hikhakk/genmedia-mcp"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "hindsightai/hindsight",
+      "source_entries": [
+        "hindsightai/hindsight"
       ],
       "starred": true
     },
@@ -2212,6 +2252,14 @@
       "source_entries": [
         "embaya/certified-kubernetes-administrator-course",
         "kodekloudhub/certified-kubernetes-administrator-course"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "Koimsurai/Arke",
+      "source_entries": [
+        "Koimsurai/Arke"
       ],
       "starred": true
     },
@@ -2726,6 +2774,14 @@
       "repository": "nanobrowser/nanobrowser",
       "source_entries": [
         "nanobrowser/nanobrowser"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "NareshJagriya/tv-town-launcher",
+      "source_entries": [
+        "NareshJagriya/tv-town-launcher"
       ],
       "starred": true
     },
@@ -3764,6 +3820,14 @@
     },
     {
       "forked": false,
+      "repository": "tangency-labs/solidcraft",
+      "source_entries": [
+        "tangency-labs/solidcraft"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "TareqAlKushari/Object-Detection-With-PyTorch-and-Custom-the-Model-By-Flask",
       "source_entries": [
         "TareqAlKushari/Object-Detection-With-PyTorch-and-Custom-the-Model-By-Flask"
@@ -4077,14 +4141,6 @@
     },
     {
       "forked": false,
-      "repository": "vectorize-io/hindsight",
-      "source_entries": [
-        "vectorize-io/hindsight"
-      ],
-      "starred": true
-    },
-    {
-      "forked": false,
       "repository": "vercel-labs/skills",
       "source_entries": [
         "vercel-labs/skills"
@@ -4333,6 +4389,14 @@
       "repository": "zonetecde/QuranCaption",
       "source_entries": [
         "zonetecde/QuranCaption"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "zou172866/Antigravity-agy-dart",
+      "source_entries": [
+        "zou172866/Antigravity-agy-dart"
       ],
       "starred": true
     },
