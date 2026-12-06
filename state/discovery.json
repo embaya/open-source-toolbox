@@ -210,6 +210,14 @@
     },
     {
       "forked": false,
+      "repository": "andrewngcanton-gif/MCP-SuperAssistant-G",
+      "source_entries": [
+        "andrewngcanton-gif/MCP-SuperAssistant-G"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "anhchienhoang/sf4-cqrs-es-demo",
       "source_entries": [
         "anhchienhoang/sf4-cqrs-es-demo"
