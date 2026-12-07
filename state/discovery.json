@@ -1091,10 +1091,9 @@
       "forked": true,
       "repository": "debpalash/VoiceStudio",
       "source_entries": [
-        "debpalash/VoiceStudio",
         "embaya/voicestudio"
       ],
-      "starred": true
+      "starred": false
     },
     {
       "forked": false,
@@ -2033,6 +2032,14 @@
         "embaya/metabigor"
       ],
       "starred": false
+    },
+    {
+      "forked": false,
+      "repository": "Jakeschincariol/instagram-agent-skill",
+      "source_entries": [
+        "Jakeschincariol/instagram-agent-skill"
+      ],
+      "starred": true
     },
     {
       "forked": false,
@@ -3247,6 +3254,14 @@
       "repository": "PHP-CS-Fixer/PHP-CS-Fixer",
       "source_entries": [
         "PHP-CS-Fixer/PHP-CS-Fixer"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "pierridotite/mobile-agent-testers",
+      "source_entries": [
+        "pierridotite/mobile-agent-testers"
       ],
       "starred": true
     },
