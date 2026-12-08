@@ -1091,9 +1091,10 @@
       "forked": true,
       "repository": "debpalash/VoiceStudio",
       "source_entries": [
+        "debpalash/VoiceStudio",
         "embaya/voicestudio"
       ],
-      "starred": false
+      "starred": true
     },
     {
       "forked": false,
@@ -1252,6 +1253,14 @@
       "repository": "Dpro-at/Tel-Agent",
       "source_entries": [
         "Dpro-at/Tel-Agent"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "DrCintas/quantum-safe",
+      "source_entries": [
+        "DrCintas/quantum-safe"
       ],
       "starred": true
     },
@@ -3969,6 +3978,15 @@
       "repository": "tldraw/tldraw",
       "source_entries": [
         "tldraw/tldraw"
+      ],
+      "starred": true
+    },
+    {
+      "forked": true,
+      "repository": "togg53192-cmd/jailbreaks",
+      "source_entries": [
+        "embaya/jailbreaks",
+        "togg53192-cmd/jailbreaks"
       ],
       "starred": true
     },
