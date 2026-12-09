@@ -1138,6 +1138,14 @@
     },
     {
       "forked": false,
+      "repository": "DimitriFourny/vibeOS",
+      "source_entries": [
+        "DimitriFourny/vibeOS"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "DioxusLabs/dioxus",
       "source_entries": [
         "DioxusLabs/dioxus"
@@ -1237,14 +1245,6 @@
       "repository": "documenso/documenso",
       "source_entries": [
         "documenso/documenso"
-      ],
-      "starred": true
-    },
-    {
-      "forked": false,
-      "repository": "Dodaios/ste80-humanizer",
-      "source_entries": [
-        "Dodaios/ste80-humanizer"
       ],
       "starred": true
     },
@@ -1672,6 +1672,14 @@
         "embaya/go-genai"
       ],
       "starred": false
+    },
+    {
+      "forked": false,
+      "repository": "grapedjuice/ytm-rs",
+      "source_entries": [
+        "grapedjuice/ytm-rs"
+      ],
+      "starred": true
     },
     {
       "forked": false,
@@ -2187,6 +2195,14 @@
         "embaya/phpinspectionsea"
       ],
       "starred": false
+    },
+    {
+      "forked": false,
+      "repository": "kaomei/stickman-video-director",
+      "source_entries": [
+        "kaomei/stickman-video-director"
+      ],
+      "starred": true
     },
     {
       "forked": false,
@@ -2928,6 +2944,14 @@
       "starred": false
     },
     {
+      "forked": false,
+      "repository": "NVlabs/nanolize",
+      "source_entries": [
+        "NVlabs/nanolize"
+      ],
+      "starred": true
+    },
+    {
       "forked": true,
       "repository": "obra/superpowers",
       "source_entries": [
@@ -2957,6 +2981,14 @@
       "repository": "ofaurax/Notes",
       "source_entries": [
         "ofaurax/Notes"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "oinkvm/oink",
+      "source_entries": [
+        "oinkvm/oink"
       ],
       "starred": true
     },
