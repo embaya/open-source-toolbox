@@ -2647,6 +2647,14 @@
     },
     {
       "forked": false,
+      "repository": "midudev/midulive",
+      "source_entries": [
+        "midudev/midulive"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "milind-soni/OpenMausBot",
       "source_entries": [
         "milind-soni/OpenMausBot"
@@ -2722,6 +2730,14 @@
       "repository": "mohamedabdou-ai/reel-studio",
       "source_entries": [
         "mohamedabdou-ai/reel-studio"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "monid-ai/monid",
+      "source_entries": [
+        "monid-ai/monid"
       ],
       "starred": true
     },
@@ -3465,6 +3481,14 @@
         "embaya/free-for-dev"
       ],
       "starred": false
+    },
+    {
+      "forked": false,
+      "repository": "RitOnchain/awesome-claude-trading",
+      "source_entries": [
+        "RitOnchain/awesome-claude-trading"
+      ],
+      "starred": true
     },
     {
       "forked": false,
