@@ -210,6 +210,14 @@
     },
     {
       "forked": false,
+      "repository": "andrewngcanton-gif/MCP-SuperAssistant-G",
+      "source_entries": [
+        "andrewngcanton-gif/MCP-SuperAssistant-G"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "anhchienhoang/sf4-cqrs-es-demo",
       "source_entries": [
         "anhchienhoang/sf4-cqrs-es-demo"
@@ -667,6 +675,14 @@
       "starred": true
     },
     {
+      "forked": false,
+      "repository": "cathrynlavery/diagram-design",
+      "source_entries": [
+        "cathrynlavery/diagram-design"
+      ],
+      "starred": true
+    },
+    {
       "forked": true,
       "repository": "catnip-ai-tech/MaineCoon",
       "source_entries": [
@@ -1064,6 +1080,14 @@
       "starred": true
     },
     {
+      "forked": false,
+      "repository": "DeadInternetStudios/100x-engineer-skill",
+      "source_entries": [
+        "DeadInternetStudios/100x-engineer-skill"
+      ],
+      "starred": true
+    },
+    {
       "forked": true,
       "repository": "debpalash/VoiceStudio",
       "source_entries": [
@@ -1109,6 +1133,14 @@
       "repository": "DimCyan/iOS-remote",
       "source_entries": [
         "DimCyan/iOS-remote"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "DimitriFourny/vibeOS",
+      "source_entries": [
+        "DimitriFourny/vibeOS"
       ],
       "starred": true
     },
@@ -1229,6 +1261,14 @@
       "repository": "Dpro-at/Tel-Agent",
       "source_entries": [
         "Dpro-at/Tel-Agent"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "DrCintas/quantum-safe",
+      "source_entries": [
+        "DrCintas/quantum-safe"
       ],
       "starred": true
     },
@@ -1602,6 +1642,14 @@
       "starred": true
     },
     {
+      "forked": false,
+      "repository": "google-gemini/demolab",
+      "source_entries": [
+        "google-gemini/demolab"
+      ],
+      "starred": true
+    },
+    {
       "forked": true,
       "repository": "google-gemini/gemini-cli",
       "source_entries": [
@@ -1632,6 +1680,14 @@
         "embaya/go-genai"
       ],
       "starred": false
+    },
+    {
+      "forked": false,
+      "repository": "grapedjuice/ytm-rs",
+      "source_entries": [
+        "grapedjuice/ytm-rs"
+      ],
+      "starred": true
     },
     {
       "forked": false,
@@ -1750,6 +1806,14 @@
     },
     {
       "forked": false,
+      "repository": "heartleo/zlib",
+      "source_entries": [
+        "heartleo/zlib"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "hejrafal/reactchat",
       "source_entries": [
         "hejrafal/reactchat"
@@ -1830,9 +1894,17 @@
     },
     {
       "forked": false,
-      "repository": "Hikhakk/higgsfield-mcp-unified",
+      "repository": "Hikhakk/genmedia-mcp",
       "source_entries": [
-        "Hikhakk/higgsfield-mcp-unified"
+        "Hikhakk/genmedia-mcp"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "hindsightai/hindsight",
+      "source_entries": [
+        "hindsightai/hindsight"
       ],
       "starred": true
     },
@@ -1988,6 +2060,14 @@
     },
     {
       "forked": false,
+      "repository": "Jakeschincariol/instagram-agent-skill",
+      "source_entries": [
+        "Jakeschincariol/instagram-agent-skill"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "Jakeschincariol/replica-skill",
       "source_entries": [
         "Jakeschincariol/replica-skill"
@@ -2126,6 +2206,14 @@
     },
     {
       "forked": false,
+      "repository": "kaomei/stickman-video-director",
+      "source_entries": [
+        "kaomei/stickman-video-director"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "karpathy/autoresearch",
       "source_entries": [
         "karpathy/autoresearch"
@@ -2212,6 +2300,14 @@
       "source_entries": [
         "embaya/certified-kubernetes-administrator-course",
         "kodekloudhub/certified-kubernetes-administrator-course"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "Koimsurai/Arke",
+      "source_entries": [
+        "Koimsurai/Arke"
       ],
       "starred": true
     },
@@ -2559,6 +2655,14 @@
     },
     {
       "forked": false,
+      "repository": "midudev/midulive",
+      "source_entries": [
+        "midudev/midulive"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "milind-soni/OpenMausBot",
       "source_entries": [
         "milind-soni/OpenMausBot"
@@ -2634,6 +2738,14 @@
       "repository": "mohamedabdou-ai/reel-studio",
       "source_entries": [
         "mohamedabdou-ai/reel-studio"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "monid-ai/monid",
+      "source_entries": [
+        "monid-ai/monid"
       ],
       "starred": true
     },
@@ -2726,6 +2838,14 @@
       "repository": "nanobrowser/nanobrowser",
       "source_entries": [
         "nanobrowser/nanobrowser"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "NareshJagriya/tv-town-launcher",
+      "source_entries": [
+        "NareshJagriya/tv-town-launcher"
       ],
       "starred": true
     },
@@ -2848,6 +2968,14 @@
       "starred": false
     },
     {
+      "forked": false,
+      "repository": "NVlabs/nanolize",
+      "source_entries": [
+        "NVlabs/nanolize"
+      ],
+      "starred": true
+    },
+    {
       "forked": true,
       "repository": "obra/superpowers",
       "source_entries": [
@@ -2877,6 +3005,14 @@
       "repository": "ofaurax/Notes",
       "source_entries": [
         "ofaurax/Notes"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "oinkvm/oink",
+      "source_entries": [
+        "oinkvm/oink"
       ],
       "starred": true
     },
@@ -3188,6 +3324,14 @@
     },
     {
       "forked": false,
+      "repository": "pierridotite/mobile-agent-testers",
+      "source_entries": [
+        "pierridotite/mobile-agent-testers"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "plannotator/effective-html",
       "source_entries": [
         "plannotator/effective-html"
@@ -3345,6 +3489,14 @@
         "embaya/free-for-dev"
       ],
       "starred": false
+    },
+    {
+      "forked": false,
+      "repository": "RitOnchain/awesome-claude-trading",
+      "source_entries": [
+        "RitOnchain/awesome-claude-trading"
+      ],
+      "starred": true
     },
     {
       "forked": false,
@@ -3764,6 +3916,14 @@
     },
     {
       "forked": false,
+      "repository": "tangency-labs/solidcraft",
+      "source_entries": [
+        "tangency-labs/solidcraft"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "TareqAlKushari/Object-Detection-With-PyTorch-and-Custom-the-Model-By-Flask",
       "source_entries": [
         "TareqAlKushari/Object-Detection-With-PyTorch-and-Custom-the-Model-By-Flask"
@@ -3882,6 +4042,15 @@
       "repository": "tldraw/tldraw",
       "source_entries": [
         "tldraw/tldraw"
+      ],
+      "starred": true
+    },
+    {
+      "forked": true,
+      "repository": "togg53192-cmd/jailbreaks",
+      "source_entries": [
+        "embaya/jailbreaks",
+        "togg53192-cmd/jailbreaks"
       ],
       "starred": true
     },
@@ -4074,14 +4243,6 @@
         "embaya/justhireme"
       ],
       "starred": false
-    },
-    {
-      "forked": false,
-      "repository": "vectorize-io/hindsight",
-      "source_entries": [
-        "vectorize-io/hindsight"
-      ],
-      "starred": true
     },
     {
       "forked": false,
@@ -4333,6 +4494,14 @@
       "repository": "zonetecde/QuranCaption",
       "source_entries": [
         "zonetecde/QuranCaption"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "zou172866/Antigravity-agy-dart",
+      "source_entries": [
+        "zou172866/Antigravity-agy-dart"
       ],
       "starred": true
     },
