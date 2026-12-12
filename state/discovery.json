@@ -2460,6 +2460,15 @@
       "starred": true
     },
     {
+      "forked": true,
+      "repository": "LukasNiessen/kubernetes-skill",
+      "source_entries": [
+        "embaya/kubernetes-skill",
+        "LukasNiessen/kubernetes-skill"
+      ],
+      "starred": true
+    },
+    {
       "forked": false,
       "repository": "luongnv89/claude-howto",
       "source_entries": [
