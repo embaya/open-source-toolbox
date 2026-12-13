@@ -1363,6 +1363,14 @@
     },
     {
       "forked": false,
+      "repository": "elementalsouls/Claude-BugHunter",
+      "source_entries": [
+        "elementalsouls/Claude-BugHunter"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "elie222/inbox-zero",
       "source_entries": [
         "elie222/inbox-zero"
