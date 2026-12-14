@@ -1258,6 +1258,14 @@
     },
     {
       "forked": false,
+      "repository": "doorlessai/stickman-video-director",
+      "source_entries": [
+        "doorlessai/stickman-video-director"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "Dpro-at/Tel-Agent",
       "source_entries": [
         "Dpro-at/Tel-Agent"
@@ -1664,6 +1672,14 @@
         "embaya/gemini-cli"
       ],
       "starred": false
+    },
+    {
+      "forked": false,
+      "repository": "google-research/harness2",
+      "source_entries": [
+        "google-research/harness2"
+      ],
+      "starred": true
     },
     {
       "forked": false,
@@ -2211,14 +2227,6 @@
         "embaya/phpinspectionsea"
       ],
       "starred": false
-    },
-    {
-      "forked": false,
-      "repository": "kaomei/stickman-video-director",
-      "source_entries": [
-        "kaomei/stickman-video-director"
-      ],
-      "starred": true
     },
     {
       "forked": false,
