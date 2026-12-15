@@ -1258,6 +1258,14 @@
     },
     {
       "forked": false,
+      "repository": "doorlessai/explainer-video",
+      "source_entries": [
+        "doorlessai/explainer-video"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "doorlessai/stickman-video-director",
       "source_entries": [
         "doorlessai/stickman-video-director"
@@ -1325,15 +1333,6 @@
       "repository": "Edge0-AI/Edge0",
       "source_entries": [
         "Edge0-AI/Edge0"
-      ],
-      "starred": true
-    },
-    {
-      "forked": true,
-      "repository": "Egonex-AI/Understand-Anything",
-      "source_entries": [
-        "Egonex-AI/Understand-Anything",
-        "embaya/Understand-Anything"
       ],
       "starred": true
     },
@@ -2307,6 +2306,15 @@
       "repository": "KnifeLemon/Filee",
       "source_entries": [
         "KnifeLemon/Filee"
+      ],
+      "starred": true
+    },
+    {
+      "forked": true,
+      "repository": "KnowifyLab/Understand-Anything",
+      "source_entries": [
+        "embaya/Understand-Anything",
+        "KnowifyLab/Understand-Anything"
       ],
       "starred": true
     },
@@ -3381,6 +3389,14 @@
     },
     {
       "forked": false,
+      "repository": "PopostAI/popost",
+      "source_entries": [
+        "PopostAI/popost"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "PrivateBin/PrivateBin",
       "source_entries": [
         "PrivateBin/PrivateBin"
@@ -3675,6 +3691,14 @@
       "repository": "semgrep/semgrep",
       "source_entries": [
         "semgrep/semgrep"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "Setups-Works/getfoss",
+      "source_entries": [
+        "Setups-Works/getfoss"
       ],
       "starred": true
     },
@@ -4444,6 +4468,14 @@
       "repository": "xtool-org/xtool",
       "source_entries": [
         "xtool-org/xtool"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "Yasine8710/orbit",
+      "source_entries": [
+        "Yasine8710/orbit"
       ],
       "starred": true
     },
