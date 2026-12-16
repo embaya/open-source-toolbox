@@ -161,6 +161,14 @@
     },
     {
       "forked": false,
+      "repository": "AlexsJones/llmfit",
+      "source_entries": [
+        "AlexsJones/llmfit"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "aliasrobotics/cai",
       "source_entries": [
         "aliasrobotics/cai"
