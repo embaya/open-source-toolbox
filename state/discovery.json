@@ -390,6 +390,14 @@
       "starred": true
     },
     {
+      "forked": false,
+      "repository": "Atharvsinh-codez/REA-Web",
+      "source_entries": [
+        "Atharvsinh-codez/REA-Web"
+      ],
+      "starred": true
+    },
+    {
       "forked": true,
       "repository": "Augani/openreel-video",
       "source_entries": [
@@ -485,6 +493,14 @@
       "repository": "b-viguier/Slip",
       "source_entries": [
         "b-viguier/Slip"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "baidu/Unlimited-OCR",
+      "source_entries": [
+        "baidu/Unlimited-OCR"
       ],
       "starred": true
     },
@@ -1433,6 +1449,14 @@
       "repository": "enix/x509-certificate-exporter",
       "source_entries": [
         "enix/x509-certificate-exporter"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "erkamyaman/safe-anything",
+      "source_entries": [
+        "erkamyaman/safe-anything"
       ],
       "starred": true
     },
