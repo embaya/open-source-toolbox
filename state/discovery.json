@@ -618,6 +618,14 @@
     },
     {
       "forked": false,
+      "repository": "Bndrwe/andrewframes",
+      "source_entries": [
+        "Bndrwe/andrewframes"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "boffti/starwire",
       "source_entries": [
         "boffti/starwire"
@@ -1457,6 +1465,14 @@
       "repository": "enix/x509-certificate-exporter",
       "source_entries": [
         "enix/x509-certificate-exporter"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "erkamyaman/rea-games",
+      "source_entries": [
+        "erkamyaman/rea-games"
       ],
       "starred": true
     },
@@ -3437,6 +3453,14 @@
     },
     {
       "forked": false,
+      "repository": "pranshuparmar/witr",
+      "source_entries": [
+        "pranshuparmar/witr"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "PrivateBin/PrivateBin",
       "source_entries": [
         "PrivateBin/PrivateBin"
@@ -3641,6 +3665,14 @@
       "repository": "rohitg00/ai-engineering-from-scratch",
       "source_entries": [
         "rohitg00/ai-engineering-from-scratch"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "RustXNG/RustXNG",
+      "source_entries": [
+        "RustXNG/RustXNG"
       ],
       "starred": true
     },
