@@ -1724,9 +1724,10 @@
       "forked": true,
       "repository": "google-gemini/gemini-cli",
       "source_entries": [
-        "embaya/gemini-cli"
+        "embaya/gemini-cli",
+        "google-gemini/gemini-cli"
       ],
-      "starred": false
+      "starred": true
     },
     {
       "forked": false,
@@ -2221,6 +2222,14 @@
     },
     {
       "forked": false,
+      "repository": "jordan-gibbs/hyperresearch",
+      "source_entries": [
+        "jordan-gibbs/hyperresearch"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "jorge07/symfony-7-es-cqrs-boilerplate",
       "source_entries": [
         "jorge07/symfony-7-es-cqrs-boilerplate"
@@ -2430,6 +2439,14 @@
       "repository": "langfuse/langfuse",
       "source_entries": [
         "langfuse/langfuse"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "Leonxlnx/cinetic",
+      "source_entries": [
+        "Leonxlnx/cinetic"
       ],
       "starred": true
     },
@@ -2971,6 +2988,14 @@
         "embaya/open-design"
       ],
       "starred": false
+    },
+    {
+      "forked": false,
+      "repository": "nexu-io/opentv",
+      "source_entries": [
+        "nexu-io/opentv"
+      ],
+      "starred": true
     },
     {
       "forked": true,
@@ -3517,6 +3542,14 @@
     },
     {
       "forked": false,
+      "repository": "QwenLM/Qwen-SVG",
+      "source_entries": [
+        "QwenLM/Qwen-SVG"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "QwenLM/Qwen3-VL",
       "source_entries": [
         "QwenLM/Qwen3-VL"
@@ -3600,6 +3633,14 @@
       "repository": "RitOnchain/awesome-claude-trading",
       "source_entries": [
         "RitOnchain/awesome-claude-trading"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "RitOnchain/opentick",
+      "source_entries": [
+        "RitOnchain/opentick"
       ],
       "starred": true
     },
