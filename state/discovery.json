@@ -1330,6 +1330,14 @@
     },
     {
       "forked": false,
+      "repository": "DrHazemAli/well-architected",
+      "source_entries": [
+        "DrHazemAli/well-architected"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "drumih/turbo-fieldfare",
       "source_entries": [
         "drumih/turbo-fieldfare"
@@ -2294,6 +2302,14 @@
     },
     {
       "forked": false,
+      "repository": "kalil0321/reverse-api-engineer",
+      "source_entries": [
+        "kalil0321/reverse-api-engineer"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "karpathy/autoresearch",
       "source_entries": [
         "karpathy/autoresearch"
@@ -2529,6 +2545,14 @@
       "source_entries": [
         "embaya/loopx",
         "loopx-project/loopx"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "lordnordic-debug/StradaOS",
+      "source_entries": [
+        "lordnordic-debug/StradaOS"
       ],
       "starred": true
     },
@@ -4270,6 +4294,14 @@
       "source_entries": [
         "embaya/Proxmox",
         "tteck/Proxmox"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "TubeLabHQ/youtube-research-skills",
+      "source_entries": [
+        "TubeLabHQ/youtube-research-skills"
       ],
       "starred": true
     },
