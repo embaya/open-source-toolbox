@@ -1688,6 +1688,15 @@
     },
     {
       "forked": true,
+      "repository": "gitilla/gitilla",
+      "source_entries": [
+        "embaya/gitilla",
+        "gitilla/gitilla"
+      ],
+      "starred": true
+    },
+    {
+      "forked": true,
       "repository": "gitroomhq/postiz-app",
       "source_entries": [
         "embaya/postiz-app",
@@ -2976,6 +2985,14 @@
       "repository": "NareshJagriya/tv-town-launcher",
       "source_entries": [
         "NareshJagriya/tv-town-launcher"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "nautechsystems/nautilus_trader",
+      "source_entries": [
+        "nautechsystems/nautilus_trader"
       ],
       "starred": true
     },
