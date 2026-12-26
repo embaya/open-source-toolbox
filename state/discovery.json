@@ -538,6 +538,14 @@
     },
     {
       "forked": false,
+      "repository": "bearcraft-studios/capcraft-android",
+      "source_entries": [
+        "bearcraft-studios/capcraft-android"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "BedrockStreaming/DaemonBundle",
       "source_entries": [
         "BedrockStreaming/DaemonBundle"
@@ -1322,6 +1330,14 @@
     },
     {
       "forked": false,
+      "repository": "DozenTwelve/Papermorph",
+      "source_entries": [
+        "DozenTwelve/Papermorph"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "Dpro-at/Tel-Agent",
       "source_entries": [
         "Dpro-at/Tel-Agent"
@@ -1497,6 +1513,14 @@
       "repository": "erkamyaman/safe-anything",
       "source_entries": [
         "erkamyaman/safe-anything"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "every-app/open-seo",
+      "source_entries": [
+        "every-app/open-seo"
       ],
       "starred": true
     },
@@ -1994,6 +2018,14 @@
       "repository": "HeyPuter/everything",
       "source_entries": [
         "HeyPuter/everything"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "Hi1talib1World/Premortem",
+      "source_entries": [
+        "Hi1talib1World/Premortem"
       ],
       "starred": true
     },
@@ -3090,6 +3122,14 @@
       "starred": true
     },
     {
+      "forked": false,
+      "repository": "nitheeshdr/getfoss",
+      "source_entries": [
+        "nitheeshdr/getfoss"
+      ],
+      "starred": true
+    },
+    {
       "forked": true,
       "repository": "NotHarshhaa/DevOps-Interview-Questions",
       "source_entries": [
@@ -3535,6 +3575,14 @@
     },
     {
       "forked": false,
+      "repository": "prash-p/anything",
+      "source_entries": [
+        "prash-p/anything"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "PrivateBin/PrivateBin",
       "source_entries": [
         "PrivateBin/PrivateBin"
@@ -3853,14 +3901,6 @@
       "repository": "semgrep/semgrep",
       "source_entries": [
         "semgrep/semgrep"
-      ],
-      "starred": true
-    },
-    {
-      "forked": false,
-      "repository": "Setups-Works/getfoss",
-      "source_entries": [
-        "Setups-Works/getfoss"
       ],
       "starred": true
     },
