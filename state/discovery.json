@@ -46,6 +46,14 @@
     },
     {
       "forked": false,
+      "repository": "ACE-Music/ACE-Music-V1-Flash",
+      "source_entries": [
+        "ACE-Music/ACE-Music-V1-Flash"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "ackintosh/ganesha",
       "source_entries": [
         "ackintosh/ganesha"
@@ -848,9 +856,9 @@
     },
     {
       "forked": false,
-      "repository": "collabs-inc/collab-public",
+      "repository": "collabs-inc/collab-canvas",
       "source_entries": [
-        "collabs-inc/collab-public"
+        "collabs-inc/collab-canvas"
       ],
       "starred": true
     },
@@ -1812,9 +1820,9 @@
     },
     {
       "forked": false,
-      "repository": "grapedjuice/ytm-rs",
+      "repository": "grapedjuice/aeri",
       "source_entries": [
-        "grapedjuice/ytm-rs"
+        "grapedjuice/aeri"
       ],
       "starred": true
     },
