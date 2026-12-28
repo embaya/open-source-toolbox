@@ -2157,6 +2157,22 @@
     },
     {
       "forked": false,
+      "repository": "ieasybooks/waraqa",
+      "source_entries": [
+        "ieasybooks/waraqa"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "ieasybooks/waraqa-rs",
+      "source_entries": [
+        "ieasybooks/waraqa-rs"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "ImDarkTom/LlamaPen",
       "source_entries": [
         "ImDarkTom/LlamaPen"
@@ -4123,6 +4139,14 @@
         "embaya/pixelrag"
       ],
       "starred": false
+    },
+    {
+      "forked": false,
+      "repository": "stormhop/kurlo",
+      "source_entries": [
+        "stormhop/kurlo"
+      ],
+      "starred": true
     },
     {
       "forked": true,
