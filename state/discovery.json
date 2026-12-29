@@ -1510,6 +1510,14 @@
     },
     {
       "forked": false,
+      "repository": "erdemozkan/vlc-live-subs",
+      "source_entries": [
+        "erdemozkan/vlc-live-subs"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "erkamyaman/rea-games",
       "source_entries": [
         "erkamyaman/rea-games"
@@ -2149,6 +2157,30 @@
     },
     {
       "forked": false,
+      "repository": "HybridRobotics/berkeley-humanoid-lite",
+      "source_entries": [
+        "HybridRobotics/berkeley-humanoid-lite"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "HybridRobotics/berkeley-humanoid-lite-assets",
+      "source_entries": [
+        "HybridRobotics/berkeley-humanoid-lite-assets"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "HybridRobotics/berkeley-humanoid-lite-lowlevel",
+      "source_entries": [
+        "HybridRobotics/berkeley-humanoid-lite-lowlevel"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "hypit-ai/hypit",
       "source_entries": [
         "hypit-ai/hypit"
@@ -2168,6 +2200,14 @@
       "repository": "ieasybooks/waraqa-rs",
       "source_entries": [
         "ieasybooks/waraqa-rs"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "igorsyrbu/openboard",
+      "source_entries": [
+        "igorsyrbu/openboard"
       ],
       "starred": true
     },
@@ -3326,10 +3366,10 @@
     },
     {
       "forked": true,
-      "repository": "OpenCut-app/OpenCut",
+      "repository": "OpenCut-app/editor",
       "source_entries": [
         "embaya/opencut",
-        "OpenCut-app/OpenCut"
+        "OpenCut-app/editor"
       ],
       "starred": true
     },
