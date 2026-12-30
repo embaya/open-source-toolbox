@@ -1819,6 +1819,14 @@
       "starred": true
     },
     {
+      "forked": false,
+      "repository": "google/filament",
+      "source_entries": [
+        "google/filament"
+      ],
+      "starred": true
+    },
+    {
       "forked": true,
       "repository": "googleapis/go-genai",
       "source_entries": [
