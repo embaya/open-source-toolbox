@@ -208,6 +208,14 @@
       "starred": true
     },
     {
+      "forked": false,
+      "repository": "alirezarezvani/claude-skills",
+      "source_entries": [
+        "alirezarezvani/claude-skills"
+      ],
+      "starred": true
+    },
+    {
       "forked": true,
       "repository": "Alishahryar1/free-claude-code",
       "source_entries": [
@@ -694,14 +702,6 @@
       "repository": "bytedance/deer-flow",
       "source_entries": [
         "bytedance/deer-flow"
-      ],
-      "starred": true
-    },
-    {
-      "forked": false,
-      "repository": "bytedance/UI-TARS-desktop",
-      "source_entries": [
-        "bytedance/UI-TARS-desktop"
       ],
       "starred": true
     },
@@ -2280,6 +2280,14 @@
       "repository": "Jakeschincariol/replica-skill",
       "source_entries": [
         "Jakeschincariol/replica-skill"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "Jakeschincariol/youtube-agent-skill",
+      "source_entries": [
+        "Jakeschincariol/youtube-agent-skill"
       ],
       "starred": true
     },
