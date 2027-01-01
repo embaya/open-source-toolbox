@@ -4,6 +4,14 @@
   "repositories": [
     {
       "forked": false,
+      "repository": "0x0Aclies/aws-console-sim",
+      "source_entries": [
+        "0x0Aclies/aws-console-sim"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "0x4m4/hexstrike-ai",
       "source_entries": [
         "0x4m4/hexstrike-ai"
