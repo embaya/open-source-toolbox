@@ -4,6 +4,14 @@
   "repositories": [
     {
       "forked": false,
+      "repository": "0x0Aclies/aws-console-sim",
+      "source_entries": [
+        "0x0Aclies/aws-console-sim"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "0x4m4/hexstrike-ai",
       "source_entries": [
         "0x4m4/hexstrike-ai"
@@ -204,6 +212,14 @@
       "repository": "alibaba/zvec",
       "source_entries": [
         "alibaba/zvec"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "alirezarezvani/claude-skills",
+      "source_entries": [
+        "alirezarezvani/claude-skills"
       ],
       "starred": true
     },
@@ -694,14 +710,6 @@
       "repository": "bytedance/deer-flow",
       "source_entries": [
         "bytedance/deer-flow"
-      ],
-      "starred": true
-    },
-    {
-      "forked": false,
-      "repository": "bytedance/UI-TARS-desktop",
-      "source_entries": [
-        "bytedance/UI-TARS-desktop"
       ],
       "starred": true
     },
@@ -1510,6 +1518,14 @@
     },
     {
       "forked": false,
+      "repository": "erdemozkan/vlc-live-subs",
+      "source_entries": [
+        "erdemozkan/vlc-live-subs"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "erkamyaman/rea-games",
       "source_entries": [
         "erkamyaman/rea-games"
@@ -1807,6 +1823,14 @@
       "repository": "google/elephant-goldfish-model",
       "source_entries": [
         "google/elephant-goldfish-model"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "google/filament",
+      "source_entries": [
+        "google/filament"
       ],
       "starred": true
     },
@@ -2149,6 +2173,30 @@
     },
     {
       "forked": false,
+      "repository": "HybridRobotics/berkeley-humanoid-lite",
+      "source_entries": [
+        "HybridRobotics/berkeley-humanoid-lite"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "HybridRobotics/berkeley-humanoid-lite-assets",
+      "source_entries": [
+        "HybridRobotics/berkeley-humanoid-lite-assets"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "HybridRobotics/berkeley-humanoid-lite-lowlevel",
+      "source_entries": [
+        "HybridRobotics/berkeley-humanoid-lite-lowlevel"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
       "repository": "hypit-ai/hypit",
       "source_entries": [
         "hypit-ai/hypit"
@@ -2168,6 +2216,14 @@
       "repository": "ieasybooks/waraqa-rs",
       "source_entries": [
         "ieasybooks/waraqa-rs"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "igorsyrbu/openboard",
+      "source_entries": [
+        "igorsyrbu/openboard"
       ],
       "starred": true
     },
@@ -2232,6 +2288,14 @@
       "repository": "Jakeschincariol/replica-skill",
       "source_entries": [
         "Jakeschincariol/replica-skill"
+      ],
+      "starred": true
+    },
+    {
+      "forked": false,
+      "repository": "Jakeschincariol/youtube-agent-skill",
+      "source_entries": [
+        "Jakeschincariol/youtube-agent-skill"
       ],
       "starred": true
     },
@@ -3326,10 +3390,10 @@
     },
     {
       "forked": true,
-      "repository": "OpenCut-app/OpenCut",
+      "repository": "OpenCut-app/editor",
       "source_entries": [
         "embaya/opencut",
-        "OpenCut-app/OpenCut"
+        "OpenCut-app/editor"
       ],
       "starred": true
     },
